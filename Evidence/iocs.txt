@@ -1,0 +1,19 @@
+Phishing Campaign Indicators
+
+Sender Email:
+banco.bradesco@atendimento.com.br
+
+Return Path:
+root@ubuntu-s-1vcpu-1gb-35gb-intel-sfo3-06
+
+Malicious Infrastructure IP:
+137.184.34.4
+
+Mail Server:
+Postfix on Ubuntu VPS
+
+Hosting Provider:
+DigitalOcean
+
+Impersonated Brand:
+Banco Bradesco
